@@ -24,3 +24,7 @@
 }
 .contacts-link {
 }
+.contacts-link:hover,
+.contacts-link:focus {
+  color: #404bbf;
+}
